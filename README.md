@@ -1,6 +1,8 @@
 ## DBpedia Ontology · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dbpedia/) · [Publisher resource](https://www.dbpedia.org/resources/ontology/)
+[Explore DBpedia Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dbpedia/) · [Publisher resource](https://www.dbpedia.org/resources/ontology/)
+
+Snapshot · 2026-09-15 · DBpedia contributors. Ontology tracker OWL snapshot. Instance data is outside this view. [Publisher source](https://raw.githubusercontent.com/dbpedia/ontology-tracker/master/databus/dbpedia/ontology/dbo-snapshots/dbo-snapshots.owl)
 
 Explore the classes and properties behind extracted resources. The linked repository tracks proposed ontology changes.
 
