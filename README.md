@@ -1,3 +1,21 @@
+## DBpedia Ontology · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dbpedia/) · [Publisher resource](https://www.dbpedia.org/resources/ontology/)
+
+Explore the classes and properties behind extracted resources. The linked repository tracks proposed ontology changes.
+
+```mermaid
+flowchart LR
+    A["City resource"] -->|"has country"| B["Country resource"]
+    B -->|"has capital"| C["Capital resource"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [dbpedia/ontology-tracker](https://github.com/dbpedia/ontology-tracker) at [`32f457a42b`](https://github.com/dbpedia/ontology-tracker/commit/32f457a42b910e39ef087b26f1664bd8d507518b). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # DBpedia Ontology Issue tracker
 
 [![Build Status](https://travis-ci.org/dbpedia/ontology-tracker.svg?branch=master)](https://travis-ci.org/dbpedia/ontology-tracker)
