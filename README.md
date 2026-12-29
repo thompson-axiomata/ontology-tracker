@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [dbpedia/ontology-tracker](https://github.com/dbpedia/ontology-tracker) at [`32f457a42b`](https://github.com/dbpedia/ontology-tracker/commit/32f457a42b910e39ef087b26f1664bd8d507518b). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [dbpedia/ontology-tracker](https://github.com/dbpedia/ontology-tracker) at [`32f457a42b`](https://github.com/dbpedia/ontology-tracker/commit/32f457a42b910e39ef087b26f1664bd8d507518b). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
