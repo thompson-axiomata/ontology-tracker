@@ -1,8 +1,12 @@
-## DBpedia Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> DBpedia Ontology · Independent study guide
 
 [Explore DBpedia Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dbpedia-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dbpedia/) · [Publisher resource](https://www.dbpedia.org/resources/ontology/)
 
 Snapshot · 2026-09-15 · DBpedia contributors. Ontology tracker OWL snapshot. Instance data is outside this view. [Publisher source](https://raw.githubusercontent.com/dbpedia/ontology-tracker/master/databus/dbpedia/ontology/dbo-snapshots/dbo-snapshots.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="DBpedia Ontology architecture: agents and places, works and events, nature and technology"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/ontology-tracker/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-tracker/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of DBpedia Ontology, 32 of its best-connected classes"></a></p>
 
@@ -35,5 +39,3 @@ This Thompson Axiomata fork follows [dbpedia/ontology-tracker](https://github.co
 [![Build Status](https://travis-ci.org/dbpedia/ontology-tracker.svg?branch=master)](https://travis-ci.org/dbpedia/ontology-tracker)
 
  This repository is used as an issue tracker (https://github.com/dbpedia/ontology-tracker/issues) for modification requests in the DBpedia Ontology and also will be updated with new snapshots of the DBpedia ontology (~every 30 minutes if changes occured).
-
-
